@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Zocabón | Restaurante en el Centro de Durango · Menu in English</title>
+<meta name="description" content="Restaurante El Zocabón, cocina mexicana y duranguense en la planta baja del Palacio de las Rosas, Centro de Durango. Carta en español e inglés. Abierto todos los días de 7:30 a.m. a 10:45 p.m.">
+<meta name="theme-color" content="#F5EAD7">
+<!-- Vista previa al compartir: cuando el sitio tenga dominio, cambia assets/og.jpg por https://TU-DOMINIO/assets/og.jpg -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="El Zocabón | Restaurante en el Centro de Durango">
+<meta property="og:description" content="Cocina de Durango con más de 40 años en el Palacio de las Rosas. Carta en español e inglés.">
+<meta property="og:image" content="assets/og.jpg"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23F5EAD7'/%3E%3Cpath d='M14 56V30a18 18 0 0 1 36 0v26' fill='none' stroke='%2323190F' stroke-width='7'/%3E%3Cpath d='M24 56V32a8 8 0 0 1 16 0v24z' fill='%23B0441C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=IBM+Plex+Mono:wght@500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --crema:#F5EAD7; --crema2:#EDDDC3; --papel:#FBF4E8;
+  --tinta:#23190F; --tinta2:#5A4A3A;
+  --talavera:#1F3C78; --talavera2:#16295A;
+  --terracota:#B0441C; --terracota2:#93361A;
+  --mostaza:#D9A13B;
+  --ease:cubic-bezier(.22,.8,.24,1); --ease2:cubic-bezier(.65,0,.35,1);
+  --fd:'Big Shoulders Display',Impact,'Arial Narrow',sans-serif;
+  --fb:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --fm:'IBM Plex Mono',ui-monospace,Consolas,monospace;
+  --tshadow:0 1px 2px rgba(20,12,6,.95),0 3px 12px rgba(20,12,6,.78),0 10px 44px rgba(20,12,6,.8);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden;overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{overflow-x:hidden;overflow-x:clip;background:var(--crema);color:var(--tinta);font:400 17px/1.6 var(--fb);animation:pagein .9s var(--ease) both}
+@keyframes pagein{from{opacity:0}to{opacity:1}}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:root[data-lang="es"] body [lang="en"],:root[data-lang="en"] body [lang="es"]{display:none!important}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-60px;z-index:100;background:var(--talavera);color:var(--papel);padding:10px 16px;border-radius:10px;transition:top .3s var(--ease)}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--terracota);outline-offset:3px;border-radius:6px}
+body.swapping main,body.swapping .nav-links{opacity:.15;transition:opacity .16s var(--ease2)}
+main,.nav-links{transition:opacity .3s var(--ease)}
+
+/* capa ambiental fija */
+.ambient{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.ambient::before{content:"";position:absolute;width:70vmax;height:70vmax;left:-20vmax;top:-25vmax;border-radius:50%;background:radial-gradient(circle,rgba(217,161,59,.20),rgba(217,161,59,0) 65%);animation:drift 70s ease-in-out infinite alternate}
+.ambient::after{content:"";position:absolute;inset:0;opacity:.32;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+@keyframes drift{to{transform:translate(70vw,60vh)}}
+
+/* navegación */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;gap:24px;padding:14px clamp(16px,4vw,48px);transition:background .4s var(--ease),box-shadow .4s var(--ease),transform .5s var(--ease)}
+.nav.solid{background:rgba(245,234,215,.92);backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(35,25,15,.12)}
+.brand{display:block;width:74px;height:65px;background:var(--tinta);-webkit-mask:url(assets/logo.png) center/contain no-repeat;mask:url(assets/logo.png) center/contain no-repeat;flex:none}
+.nav-links{display:flex;gap:26px;list-style:none;margin-left:auto}
+.nav-links a{text-decoration:none;font-weight:500;font-size:15px;position:relative;padding:4px 0}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--terracota);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.lang{display:flex;align-items:center;background:var(--crema2);border-radius:99px;padding:4px;border:1.5px solid var(--talavera)}
+.lang::before{content:"";width:22px;height:22px;margin:0 4px 0 8px;background:var(--talavera);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18'/%3E%3C/svg%3E") center/contain no-repeat}
+.lang button{font:700 18px/1 var(--fm);letter-spacing:.06em;padding:12px 18px;border-radius:99px;transition:background .3s var(--ease),color .3s var(--ease)}
+.lang button[aria-pressed="true"]{background:var(--talavera);color:var(--papel)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font:600 15px/1 var(--fb);padding:15px 24px;border-radius:99px;transition:transform .35s var(--ease),background .35s var(--ease),box-shadow .35s var(--ease);white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--terracota);color:var(--papel);box-shadow:0 8px 24px -10px rgba(176,68,28,.7)}
+.btn-wa:hover{background:var(--terracota2)}
+.btn-line{border:1.5px solid currentColor}
+.btn svg{width:18px;height:18px;flex:none}
+.nav .btn{padding:11px 18px;font-size:14px}
+
+/* PORTADA */
+.hero{position:relative;height:280vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;flex-direction:column;padding-top:clamp(84px,11vh,120px)}
+.arch{position:relative;flex:1 1 auto;min-height:170px;max-height:585px;margin:clamp(18px,3vh,34px) auto 0;width:min(1040px,86vw);border-radius:50% 50% 0 0/42% 42% 0 0;overflow:hidden;background:#3a2818;box-shadow:0 -10px 60px -20px rgba(35,25,15,.35)}
+.arch-media{position:absolute;inset:0;background:#3a2818 center/cover no-repeat}
+.arch video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s var(--ease);transform:translateZ(0)}
+.video-ready .arch video{opacity:1}
+.video-failed .arch video{display:none}
+.arch-rim{position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 6px rgba(245,234,215,.9);pointer-events:none}
+.ring{position:absolute;left:50%;bottom:7vh;width:44px;height:44px;margin-left:-22px;color:var(--papel);opacity:.9;transition:opacity .5s var(--ease);z-index:3}
+.video-ready .ring{opacity:0}
+.chev{position:absolute;left:50%;bottom:4vh;margin-left:-12px;width:24px;height:24px;color:var(--tinta2);animation:bob 2.4s var(--ease2) infinite}
+@keyframes bob{50%{transform:translateY(8px)}}
+
+.band{position:absolute;z-index:4;--k:1}
+.band .w{display:inline-block;--kc:clamp(0,(var(--k,0) - var(--th,0))*2.6,1);opacity:var(--kc);transform:translateY(calc((1 - var(--kc))*.55em))}
+.band-a{position:relative;margin:0 clamp(16px,5vw,72px);display:grid;grid-template-columns:1fr auto;gap:28px 48px;align-items:end}
+.h1{font:900 clamp(40px,min(7.6vw,9.5vh),124px)/.88 var(--fd);text-transform:uppercase;letter-spacing:-.005em}
+.h1 .hl{color:var(--talavera)}
+.band-a .side{max-width:34ch;padding-bottom:8px;opacity:clamp(0,(var(--k) - .45)*3,1);transform:translateY(calc((1 - clamp(0,(var(--k) - .45)*3,1))*14px))}
+.band-a .side p{color:var(--tinta2);margin-bottom:18px}
+.band-a .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.lang-hero-row{grid-column:1/-1;margin-bottom:6px;opacity:clamp(0,var(--k)*3,1)}
+.lang-hero{display:flex;width:100%;align-items:center;gap:clamp(14px,2vw,26px);padding:clamp(12px,1.6vw,20px) clamp(12px,1.4vw,18px) clamp(12px,1.6vw,20px) clamp(18px,2.4vw,32px);border-radius:99px;background:var(--talavera);color:var(--papel);text-align:left;box-shadow:0 14px 30px -14px rgba(31,60,120,.75);transition:transform .35s var(--ease),background .35s var(--ease)}
+.lang-hero:hover{transform:translateY(-2px);background:var(--talavera2)}
+.lang-hero svg{width:clamp(40px,4.4vw,64px);height:clamp(40px,4.4vw,64px);color:var(--mostaza);flex:none}
+.lang-hero > span{flex:1;min-width:0}
+.lang-hero small{display:block;font:500 clamp(12px,1.1vw,15px)/1.3 var(--fm);letter-spacing:.14em;text-transform:uppercase;color:var(--mostaza)}
+.lang-hero b{display:block;font:900 clamp(26px,4.2vw,64px)/.95 var(--fd);text-transform:uppercase;letter-spacing:.01em}
+.lang-hero i{flex:none;font:900 clamp(22px,2.6vw,40px)/1 var(--fd);font-style:normal;background:var(--mostaza);color:var(--tinta);padding:clamp(12px,1.4vw,20px) clamp(18px,2.2vw,32px);border-radius:99px}
+.lang-hero{animation:langpulse 3.2s var(--ease2) infinite}
+@keyframes langpulse{0%,100%{box-shadow:0 14px 30px -14px rgba(31,60,120,.75),0 0 0 0 rgba(31,60,120,.35)}50%{box-shadow:0 14px 30px -14px rgba(31,60,120,.75),0 0 0 10px rgba(31,60,120,0)}}
+.eyebrow{font:500 12.5px/1.4 var(--fm);letter-spacing:.14em;text-transform:uppercase;color:var(--terracota)}
+.band-a .eyebrow{grid-column:1/-1;margin-bottom:-12px;opacity:clamp(0,var(--k)*3,1)}
+.hours-card{position:absolute;z-index:5;left:calc(50% - min(520px,43vw) + 28px);bottom:28px;background:var(--papel);border-radius:18px;padding:14px 18px;display:flex;gap:12px;align-items:center;box-shadow:0 18px 40px -18px rgba(35,25,15,.45);white-space:nowrap}
+.hours-card svg{width:30px;height:30px;color:var(--talavera)}
+.hours-card b{display:block;font:700 19px/1.1 var(--fd);text-transform:uppercase;letter-spacing:.02em}
+.hours-card small{font:500 12px/1.3 var(--fm);color:var(--tinta2)}
+
+.band-b,.band-c{left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;color:var(--papel);text-shadow:var(--tshadow);padding:0 6vw}
+.band-b::before,.band-c::before{content:"";position:absolute;inset:-30% -4%;pointer-events:none;z-index:-1;opacity:calc(.25 + .75*var(--k,1));background:radial-gradient(ellipse 62% 56% at 50% 50%,rgba(20,12,6,.68) 0%,rgba(20,12,6,.45) 46%,rgba(20,12,6,0) 76%)}
+.band-b .w{transform:scale(calc(.82 + .18*var(--kc)))}
+.big{font:900 clamp(48px,8.4vw,140px)/.9 var(--fd);text-transform:uppercase}
+.band-b .eyebrow,.band-c .eyebrow{color:var(--mostaza);text-shadow:0 1px 3px rgba(20,12,6,.9);margin-bottom:18px;display:block}
+.band-c .sub{max-width:40ch;margin:22px auto 0;font-size:clamp(17px,1.5vw,21px);--ks:clamp(0,(var(--k) - .55)*4,1);opacity:var(--ks);transform:translateY(calc((1 - var(--ks))*12px))}
+.band-c .ctas{display:flex;gap:12px;justify-content:center;margin-top:30px;flex-wrap:wrap;--kb:clamp(0,(var(--k) - .72)*5,1);opacity:var(--kb);transform:translateY(calc((1 - var(--kb))*12px))}
+.band-c .btn{text-shadow:none}
+.band-c .btn-line{color:var(--papel)}
+@media (max-height:560px){.hours-card,.chev,.ring{display:none}}
+
+/* PORTADA ESTÁTICA: las mismas cinco condiciones que en JavaScript */
+@media (max-width: 720px), (orientation: portrait) and (max-width: 1024px), (orientation: portrait) and (pointer: coarse), (orientation: landscape) and (pointer: coarse) and (max-height: 560px), (prefers-reduced-motion: reduce){
+  .hero{height:auto}
+  .stage{position:relative;height:auto;min-height:0;overflow:visible;padding:110px clamp(16px,5vw,48px) 40px}
+  .band{position:relative;opacity:1!important;visibility:visible!important;--k:1!important}
+  .band-a{margin:0;grid-template-columns:1fr}
+  .stage{display:block}
+  .band-b,.band-c,.ring,.chev,.arch-rim{display:none}
+  .arch{position:relative;flex:none;max-height:none;margin:34px 0 0;width:100%;height:min(66vh,560px);transform:none!important;border-radius:50% 50% 24px 24px/30% 30% 24px 24px}
+  .arch video{display:none}
+  .arch-media{background-image:url(assets/hero-static.jpg)}
+  .hours-card{position:absolute;left:16px;bottom:16px;transform:none}
+  .stage .hours-wrap{position:relative}
+}
+
+/* SECCIONES */
+section{position:relative}
+.wrap{width:min(1200px,100% - clamp(32px,8vw,96px));margin:0 auto}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.in .rv{opacity:1;transform:none;transition-delay:calc(var(--i,0)*90ms)}
+.in.settled .rv{transition-delay:0ms}
+.h2{font:900 clamp(40px,5.6vw,84px)/.92 var(--fd);text-transform:uppercase}
+.h2 .hl{color:var(--talavera)}
+.lead{font-size:clamp(17px,1.4vw,19px);color:var(--tinta2);max-width:52ch}
+
+/* intro */
+.intro{padding:clamp(90px,12vw,160px) 0 clamp(60px,8vw,100px)}
+.statement{font:700 clamp(30px,3.6vw,54px)/1.08 var(--fd);text-transform:uppercase;max-width:24ch;margin-left:auto}
+.statement em{font-style:normal;color:var(--terracota)}
+.intro-top{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:start}
+.rating{display:flex;flex-direction:column;gap:8px;padding-top:10px}
+.rating .stars{color:var(--mostaza);font-size:20px;letter-spacing:3px}
+.rating small{font:500 12.5px/1.4 var(--fm);color:var(--tinta2)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(60px,8vw,110px);border-top:1.5px solid rgba(35,25,15,.25)}
+.stat{padding:26px 22px 0;border-left:1.5px solid rgba(35,25,15,.25)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font:900 clamp(46px,5vw,78px)/1 var(--fd)}
+.stat span{font-size:15px;color:var(--tinta2)}
+
+/* carta */
+.carta{padding:clamp(70px,9vw,120px) 0;background:var(--papel);border-radius:clamp(28px,4vw,56px) clamp(28px,4vw,56px) 0 0}
+.carta-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+.tabs{display:flex;gap:6px;background:var(--crema);border-radius:99px;padding:5px;position:relative;border:1px solid rgba(35,25,15,.22)}
+.tab{position:relative;z-index:1;font:600 15px/1 var(--fb);padding:13px 20px;border-radius:99px;transition:color .35s var(--ease)}
+.tab[aria-selected="true"]{color:var(--papel)}
+.tab-ink{position:absolute;top:5px;bottom:5px;left:0;width:0;border-radius:99px;background:var(--talavera);transition:transform .5s var(--ease),width .5s var(--ease)}
+.panel{display:grid;grid-template-columns:1fr 1fr;gap:18px 56px}
+.panel[hidden]{display:none}
+.panel.show .item{animation:itemin .6s var(--ease) both;animation-delay:calc(var(--i,0)*60ms)}
+@keyframes itemin{from{opacity:0;transform:translateY(16px)}}
+.item{display:block;padding:20px 0 20px 26px;border-bottom:1px solid rgba(35,25,15,.14);position:relative}
+.item::before{content:"";position:absolute;left:2px;top:29px;width:9px;height:9px;border-radius:2px;background:var(--mostaza);transform:rotate(45deg)}
+.thumb.mono{display:grid;place-items:center;background:var(--talavera);color:var(--papel);box-shadow:inset 0 0 0 5px var(--talavera),inset 0 0 0 7px rgba(217,161,59,.75)}
+.thumb.mono::before{content:"";position:absolute;inset:14px;border-radius:50%;border:1.5px dashed rgba(251,244,232,.35);transition:transform .8s var(--ease)}
+.item:hover .thumb.mono::before{transform:rotate(45deg)}
+.thumb.mono b{position:relative;font:900 54px/1 var(--fd);color:var(--mostaza)}
+.card .ph.mono-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:var(--talavera);color:var(--papel);box-shadow:inset 0 0 0 10px var(--talavera),inset 0 0 0 12px rgba(217,161,59,.7)}
+.mono-card b{font:900 clamp(64px,7vw,96px)/.9 var(--fd);color:var(--mostaza)}
+.mono-card .mc-k{font:500 13px/1 var(--fm);letter-spacing:.14em;text-transform:uppercase}
+.thumb{position:relative;width:112px;height:112px;border-radius:18px;overflow:hidden;background:var(--crema2)}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.tag-ilus{position:absolute;left:6px;bottom:6px;font:500 9.5px/1 var(--fm);letter-spacing:.04em;background:rgba(251,244,232,.88);color:var(--tinta);padding:4px 6px;border-radius:6px}
+.item h3{font:700 23px/1.05 var(--fd);text-transform:uppercase;letter-spacing:.01em;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.item h3 .price{font:500 14px/1 var(--fm);color:var(--terracota);white-space:nowrap}
+.item .tr{display:block;font:500 12.5px/1.4 var(--fm);color:var(--talavera);margin:4px 0 6px;letter-spacing:.02em}
+.item p{font-size:15px;color:var(--tinta2);line-height:1.5}
+.corrida{grid-column:1/-1;display:grid;grid-template-columns:1fr;border-radius:28px;overflow:hidden;background:var(--talavera);color:var(--papel);margin-bottom:22px}
+.corrida-txt{padding:clamp(26px,3.4vw,44px)}
+.corrida .eyebrow{color:var(--mostaza)}
+.corrida h3{font:900 clamp(38px,4.2vw,62px)/.92 var(--fd);text-transform:uppercase;margin:12px 0 14px}
+.corrida h3 small{display:block;font:700 .5em/1.1 var(--fd);color:var(--mostaza);margin-top:8px}
+.corrida ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin-top:18px}
+.corrida li{display:flex;gap:10px;align-items:baseline;font-size:15.5px}
+.corrida li::before{content:"";flex:none;width:8px;height:8px;border-radius:2px;background:var(--mostaza);transform:rotate(45deg) translateY(-2px)}
+.corrida-img{position:relative;min-height:280px}
+.corrida-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.carta-note{margin-top:30px;font:500 13px/1.5 var(--fm);color:var(--tinta2);display:flex;gap:10px;align-items:baseline}
+
+/* tira de platillos */
+.strip{padding:clamp(70px,9vw,110px) 0 0;background:var(--papel)}
+.strip-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:28px;gap:20px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--tinta);transition:background .3s var(--ease),color .3s var(--ease),transform .3s var(--ease)}
+.arrows button:hover{background:var(--tinta);color:var(--papel)}
+.arrows svg{width:18px;height:18px}
+.rail{--pad:max(16px,calc((100vw - 1200px)/2));display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad) 30px;scroll-padding-inline:var(--pad);scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.card{flex:none;width:clamp(230px,23vw,290px);scroll-snap-align:start}
+.card .ph{position:relative;aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:var(--crema2)}
+.card img{width:100%;height:100%;object-fit:cover}
+.card h3{font:700 22px/1.1 var(--fd);text-transform:uppercase;margin-top:14px}
+.card p{font-size:14.5px;color:var(--tinta2)}
+
+/* historia */
+.historia{padding:clamp(90px,12vw,160px) 0;background:var(--papel)}
+.hist-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,90px);align-items:start}
+.hist-img{position:sticky;top:110px}
+.hist-img .frame{position:relative;border-radius:50% 50% 22px 22px/34% 34% 22px 22px;overflow:hidden;aspect-ratio:4/5}
+.hist-img img{width:100%;height:100%;object-fit:cover}
+.hist-img figcaption{font:500 12px/1.4 var(--fm);color:var(--tinta2);margin-top:12px}
+.arch-line{position:absolute;inset:-14px;width:calc(100% + 28px);height:calc(100% + 28px);pointer-events:none;color:var(--terracota);overflow:visible}
+.arch-line path{stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--draw,0))}
+.timeline{list-style:none;margin-top:44px;position:relative}
+.timeline::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--talavera),rgba(31,60,120,.15))}
+.timeline li{position:relative;padding:0 0 38px 52px}
+.timeline li::before{content:"";position:absolute;left:3px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--papel);border:3px solid var(--talavera)}
+.timeline .when{font:500 12.5px/1.4 var(--fm);letter-spacing:.12em;text-transform:uppercase;color:var(--terracota)}
+.timeline h3{font:700 clamp(26px,2.4vw,34px)/1.05 var(--fd);text-transform:uppercase;margin:6px 0 8px}
+.timeline p{color:var(--tinta2);max-width:48ch}
+
+/* viajeros */
+.viajeros{background:var(--talavera);color:var(--papel);padding:clamp(80px,10vw,140px) 0;overflow:hidden}
+.viajeros .h2 .hl{color:var(--mostaza)}
+.tile-bg{position:absolute;right:-120px;top:-120px;width:520px;height:520px;opacity:.13;color:var(--papel);animation:spin 90s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.v-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}
+.qa{background:rgba(251,244,232,.07);border:1px solid rgba(251,244,232,.22);border-radius:24px;padding:28px}
+.qa .n{font:500 12px/1 var(--fm);color:var(--mostaza);letter-spacing:.12em}
+.qa h3{font:700 26px/1.05 var(--fd);text-transform:uppercase;margin:14px 0 10px}
+.qa p{font-size:15.5px;color:rgba(251,244,232,.86)}
+.qa a{color:var(--mostaza)}
+.viajeros .lead{color:rgba(251,244,232,.86)}
+
+/* visita */
+.visita{padding:clamp(90px,12vw,150px) 0}
+.vis-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:stretch}
+.info{display:flex;flex-direction:column;gap:26px}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:16px 22px;margin-top:6px}
+.info dt{font:500 12px/1.9 var(--fm);letter-spacing:.12em;text-transform:uppercase;color:var(--terracota)}
+.info dd{font-size:17px}
+.info dd a{text-decoration-color:rgba(35,25,15,.35);text-underline-offset:4px}
+.info .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.map{position:relative;border-radius:28px;overflow:hidden;min-height:440px;background:var(--crema2);box-shadow:0 30px 60px -30px rgba(35,25,15,.45)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:saturate(.75) sepia(.12)}
+.pin{position:absolute;left:18px;top:18px;background:var(--papel);border-radius:14px;padding:10px 14px;display:flex;gap:10px;align-items:center;font:600 14px/1.2 var(--fb);box-shadow:0 10px 24px -12px rgba(35,25,15,.5)}
+.pin i{width:10px;height:10px;border-radius:50%;background:var(--terracota);position:relative}
+.pin i::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--terracota);opacity:0;animation:ping 2.6s var(--ease) infinite}
+@keyframes ping{0%{transform:scale(.5);opacity:.9}100%{transform:scale(1.8);opacity:0}}
+
+/* cierre y pie */
+.cierre{position:relative;margin:0 clamp(12px,2vw,24px);border-radius:clamp(28px,4vw,56px);overflow:hidden;min-height:56vh;display:grid;place-items:center;text-align:center;color:var(--papel);padding:80px 6vw;background:var(--terracota2)}
+.cierre > div{position:relative;z-index:2}
+.cierre .btn{text-shadow:none}
+.cierre .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.cierre .btn-line{color:var(--papel)}
+.cierre .eyebrow{color:#F3C97A}
+.cierre .btn-wa{background:var(--papel);color:var(--terracota2);box-shadow:none}
+.cierre .btn-wa:hover{background:var(--crema)}
+footer{padding:70px 0 110px}
+.foot{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:start}
+.foot .brand{width:110px;height:97px}
+.foot p,.foot li{font-size:14.5px;color:var(--tinta2)}
+.foot ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.social{display:flex;gap:10px}
+.social a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--tinta);transition:background .3s var(--ease),color .3s var(--ease)}
+.social a:hover{background:var(--tinta);color:var(--papel)}
+.social svg{width:20px;height:20px}
+.credits{margin-top:40px;padding-top:22px;border-top:1px solid rgba(35,25,15,.18);font:500 12px/1.6 var(--fm);color:var(--tinta2)}
+
+/* botón flotante para llamar */
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--terracota);color:var(--papel);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(20,60,35,.6);transform:scale(.6);opacity:0;pointer-events:none;transition:transform .5s var(--ease),opacity .5s var(--ease)}
+.fab.on{transform:none;opacity:1;pointer-events:auto}
+.fab svg{width:30px;height:30px}
+.fab::before{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 0 rgba(176,68,28,.5);animation:halo 4s ease-out infinite}
+@keyframes halo{0%{box-shadow:0 0 0 0 rgba(176,68,28,.45)}60%,100%{box-shadow:0 0 0 16px rgba(176,68,28,0)}}
+
+body.paused *,body.paused *::before,body.paused *::after{animation-play-state:paused!important}
+.off *,.off *::before,.off *::after{animation-play-state:paused!important}
+
+@media (pointer:coarse){.btn,.tab,.lang button{min-height:44px;display:inline-flex;align-items:center;justify-content:center}}
+@media (max-width:980px){
+  .nav-links{display:none}
+  .lang{margin-left:auto}
+  .panel{grid-template-columns:1fr}
+  .corrida{grid-template-columns:1fr}
+  .hist-grid,.vis-grid{grid-template-columns:1fr}
+  .hist-img{position:relative;top:0;max-width:460px}
+  .v-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){border-left:0;padding-left:0}
+  .stat{padding-bottom:22px}
+  .foot{grid-template-columns:1fr}
+  .intro-top{grid-template-columns:1fr}
+  .statement{margin-left:0}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .nav .btn span{display:none}
+  .nav .btn{padding:11px}
+  .brand{width:58px;height:51px}
+  .corrida ul{grid-template-columns:1fr}
+  .tabs{width:100%;overflow-x:auto}
+  .tab{padding:12px 14px;font-size:14px;flex:1}
+  .strip-head .arrows{display:none}
+  .lang-hero{flex-wrap:wrap;border-radius:28px;padding:18px}
+  .lang-hero > span{flex:1 1 60%}
+  .lang-hero b{font-size:32px}
+  .lang-hero i{flex:1 1 100%;text-align:center;font-size:26px}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;transition-delay:0s!important}
+  .rv{opacity:1;transform:none}
+  .arch-line path{stroke-dashoffset:0}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main"><span lang="es">Saltar al contenido</span><span lang="en">Skip to content</span></a>
+<div class="ambient" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Principal">
+  <a href="#top" class="brand" aria-label="El Zocabón, inicio"></a>
+  <ul class="nav-links">
+    <li><a href="#carta"><span lang="es">Carta</span><span lang="en">Menu</span></a></li>
+    <li><a href="#historia"><span lang="es">Historia</span><span lang="en">Our story</span></a></li>
+    <li><a href="#viajeros"><span lang="es">Viajeros</span><span lang="en">Travelers</span></a></li>
+    <li><a href="#visita"><span lang="es">Cómo llegar</span><span lang="en">Find us</span></a></li>
+  </ul>
+  <div class="lang" role="group" aria-label="Idioma / Language">
+    <button type="button" data-set="es" aria-pressed="true">ES</button>
+    <button type="button" data-set="en" aria-pressed="false">EN</button>
+  </div>
+  <a class="btn btn-wa" href="tel:+526188118083"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><span lang="es">Llamar</span><span lang="en">Call</span></a>
+</nav>
+
+<main id="main" tabindex="-1">
+<section class="hero" id="top" aria-label="Portada">
+  <div class="stage" id="stage">
+    <div class="band band-a" data-a="0" data-b="1">
+      <div class="lang-hero-row">
+        <button type="button" class="lang-hero" data-set="en" lang="es"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span><small>Menu in English · Carta en inglés</small><b>Read this page in English</b></span><i aria-hidden="true">ENGLISH →</i></button>
+        <button type="button" class="lang-hero" data-set="es" lang="en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span><small>Carta en español · Spanish menu</small><b>Ver la página en español</b></span><i aria-hidden="true">ESPAÑOL →</i></button>
+      </div>
+      <p class="eyebrow"><span lang="es">Restaurante · Centro Histórico de Durango</span><span lang="en">Restaurant · Historic center of Durango</span></p>
+      <h1 class="h1">
+        <span lang="es" class="split">Cocina de Durango en el <span class="hl">Palacio de las Rosas</span></span>
+        <span lang="en" class="split">Durango cooking inside the <span class="hl">Palacio de las Rosas</span></span>
+      </h1>
+      <div class="side">
+        <p><span lang="es">Desayunos, comida corrida y los platillos de siempre, en la planta baja de una casona del siglo XVIII. Más de 40 años en el centro.</span><span lang="en">Breakfast, set lunch and classic Mexican dishes on the ground floor of an 18th century mansion. Over 40 years downtown. The full menu is here in English.</span></p>
+        <div class="ctas">
+          <a class="btn btn-wa" href="#carta"><span lang="es">Ver la carta</span><span lang="en">See the menu</span></a>
+          <a class="btn btn-line" href="#visita"><span lang="es">Cómo llegar</span><span lang="en">Find us</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="arch" id="arch" aria-hidden="true">
+      <div class="arch-media" id="archMedia"></div>
+      <video id="hero" preload="none" muted playsinline aria-hidden="true" tabindex="-1"></video>
+      <div class="arch-rim"></div>
+    </div>
+    <div class="hours-card" id="hoursCard">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      <div><b><span lang="es">Abierto diario</span><span lang="en">Open daily</span></b><small>7:30 a.m. · 10:45 p.m.</small></div>
+    </div>
+    <svg class="ring" id="ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-opacity=".25" stroke-width="3"/><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="126" style="stroke-dashoffset:var(--ld,126)" transform="rotate(-90 24 24)"/></svg>
+    <svg class="chev" id="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="display:none"><path d="m6 9 6 6 6-6"/></svg>
+  </div>
+</section>
+
+<section class="intro" aria-labelledby="introT">
+  <div class="wrap">
+    <div class="intro-top">
+      <div class="rating rv" style="--i:0">
+        <span class="stars" aria-hidden="true">★★★★☆</span>
+        <small><span lang="es">4.2 en Google · 4,011 opiniones</span><span lang="en">4.2 on Google · 4,011 reviews</span></small>
+      </div>
+      <h2 class="statement rv" id="introT" style="--i:1">
+        <span lang="es">En El Zocabón se come <em>como en Durango</em>: caldillo, enchiladas, pozole los domingos y un <em>desayuno sin prisa</em> en el corazón del centro.</span>
+        <span lang="en">At El Zocabón you eat <em>the Durango way</em>: caldillo, enchiladas, pozole on Sundays and an <em>unhurried breakfast</em> right in the heart of downtown.</span>
+      </h2>
+    </div>
+    <div class="stats">
+      <div class="stat rv" style="--i:0"><b data-count="40" data-prefix="+">+40</b><span lang="es">años en el centro</span><span lang="en">years downtown</span></div>
+      <div class="stat rv" style="--i:1"><b data-count="4.2" data-dec="1">4.2</b><span lang="es">estrellas en Google</span><span lang="en">stars on Google</span></div>
+      <div class="stat rv" style="--i:2"><b data-count="4011" data-sep="1">4,011</b><span lang="es">opiniones de comensales</span><span lang="en">diner reviews</span></div>
+      <div class="stat rv" style="--i:3"><b>ES · EN</b><span lang="es">carta en dos idiomas</span><span lang="en">menu in two languages</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="carta" id="carta" aria-labelledby="cartaT">
+  <div class="wrap">
+    <div class="carta-head">
+      <div>
+        <p class="eyebrow rv" style="--i:0"><span lang="es">La carta · Menu in English</span><span lang="en">The menu · Carta en español</span></p>
+        <h2 class="h2 rv" id="cartaT" style="--i:1"><span lang="es">Lo que se <span class="hl">come aquí</span></span><span lang="en">What we <span class="hl">cook here</span></span></h2>
+      </div>
+      <div class="tabs rv" role="tablist" aria-label="Carta" style="--i:2">
+        <span class="tab-ink" aria-hidden="true"></span>
+        <button class="tab" role="tab" id="t-des" aria-controls="p-des" aria-selected="true"><span lang="es">Desayunos</span><span lang="en">Breakfast</span></button>
+        <button class="tab" role="tab" id="t-com" aria-controls="p-com" aria-selected="false" tabindex="-1"><span lang="es">Comida</span><span lang="en">Lunch &amp; dinner</span></button>
+        <button class="tab" role="tab" id="t-pos" aria-controls="p-pos" aria-selected="false" tabindex="-1"><span lang="es">Postres</span><span lang="en">Desserts</span></button>
+      </div>
+    </div>
+
+    <div class="panel show" id="p-des" role="tabpanel" aria-labelledby="t-des">
+      <article class="item" style="--i:0">
+        <div><h3><span lang="es">Chilaquiles mixtos</span><span lang="en">Mixed chilaquiles</span></h3><span class="tr" lang="es">Mixed chilaquiles</span><span class="tr" lang="en">Chilaquiles mixtos</span><p><span lang="es">Totopos en salsa roja y verde, con crema y queso. Pídelos con huevo o pollo.</span><span lang="en">Crispy tortilla chips in red and green salsa with cream and cheese. Add egg or chicken.</span></p></div>
+      </article>
+      <article class="item" style="--i:1">
+        <div><h3><span lang="es">Hotcakes</span><span lang="en">Pancakes</span></h3><span class="tr" lang="es">Pancakes</span><span class="tr" lang="en">Hotcakes</span><p><span lang="es">Tres hotcakes con mantequilla y miel. Van muy bien con un café.</span><span lang="en">A stack of three with butter and syrup. Best with a cup of coffee.</span></p></div>
+      </article>
+      <article class="item" style="--i:2">
+        <div><h3><span lang="es">Waffle con fruta</span><span lang="en">Fruit waffle</span></h3><span class="tr" lang="es">Fruit waffle</span><span class="tr" lang="en">Waffle con fruta</span><p><span lang="es">Plátano, fresa, granola y yogur sobre un waffle recién hecho.</span><span lang="en">Banana, strawberries, granola and yogurt on a fresh waffle.</span></p></div>
+      </article>
+      <article class="item" style="--i:3">
+        <div><h3><span lang="es">Pan francés</span><span lang="en">French toast</span></h3><span class="tr" lang="es">French toast</span><span class="tr" lang="en">Pan francés</span><p><span lang="es">Dorado en mantequilla, con fruta y miel.</span><span lang="en">Golden in butter, served with fruit and syrup.</span></p></div>
+      </article>
+    </div>
+
+    <div class="panel" id="p-com" role="tabpanel" aria-labelledby="t-com" hidden>
+      <div class="corrida">
+        <div class="corrida-txt">
+          <p class="eyebrow"><span lang="es">Todos los días</span><span lang="en">Every day</span></p>
+          <h3><span lang="es">Comida corrida</span><span lang="en">Set lunch</span></h3>
+          <p><span lang="es">Un menú completo que cambia cada día. Así es la comida de casa en Durango.</span><span lang="en">A full meal that changes every day. This is how locals eat at noon in Durango.</span></p>
+          <ul>
+            <li><span lang="es">Entrada: sopa o crema</span><span lang="en">Starter: soup or cream soup</span></li>
+            <li><span lang="es">Plato fuerte a elegir</span><span lang="en">Main dish of your choice</span></li>
+            <li><span lang="es">Agua de sabor</span><span lang="en">Fresh fruit water</span></li>
+            <li><span lang="es">Postre del día</span><span lang="en">Dessert of the day</span></li>
+          </ul>
+        </div>
+      </div>
+      <article class="item" style="--i:0">
+        <div><h3><span lang="es">Caldillo durangueño</span><span lang="en">Caldillo durangueño</span></h3><span class="tr" lang="es">Durango beef stew</span><span class="tr" lang="en">Durango beef stew</span><p><span lang="es">El platillo de la ciudad: carne de res en caldo de chile y jitomate.</span><span lang="en">The city's signature dish: beef simmered in a mild chile and tomato broth.</span></p></div>
+      </article>
+      <article class="item" style="--i:1">
+        <div><h3>Enchiladas</h3><span class="tr" lang="es">Enchiladas</span><span class="tr" lang="en">Enchiladas</span><p><span lang="es">Rojas o verdes, con crema, queso y cebolla.</span><span lang="en">Rolled tortillas in red or green salsa with cream, cheese and onion.</span></p></div>
+      </article>
+      <article class="item" style="--i:2">
+        <div><h3>Pozole</h3><span class="tr" lang="es">Hominy and pork soup</span><span class="tr" lang="en">Pozole</span><p><span lang="es">El clásico del domingo, con lechuga, rábano, orégano y tostadas.</span><span lang="en">Our Sunday classic: hominy and pork soup with lettuce, radish, oregano and tostadas.</span></p></div>
+      </article>
+      <article class="item" style="--i:3">
+        <div><h3>Sopes</h3><span class="tr" lang="es">Thick corn cakes</span><span class="tr" lang="en">Sopes</span><p><span lang="es">Base de masa con frijoles, carne, crema y queso.</span><span lang="en">Thick corn cakes topped with beans, meat, cream and cheese.</span></p></div>
+      </article>
+      <article class="item" style="--i:4">
+        <div><h3><span lang="es">Caldo de camarón</span><span lang="en">Caldo de camarón</span></h3><span class="tr" lang="es">Shrimp soup</span><span class="tr" lang="en">Shrimp soup</span><p><span lang="es">Caldo rojo con camarón y verduras.</span><span lang="en">Red broth with shrimp and vegetables.</span></p></div>
+      </article>
+      <article class="item" style="--i:5">
+        <div><h3><span lang="es">Puntas entomatadas</span><span lang="en">Puntas entomatadas</span></h3><span class="tr" lang="es">Beef tips in tomato sauce</span><span class="tr" lang="en">Beef tips in tomato sauce</span><p><span lang="es">Puntas de res en salsa de jitomate, con arroz y frijoles.</span><span lang="en">Beef tips in tomato sauce, with rice and beans.</span></p></div>
+      </article>
+    </div>
+
+    <div class="panel" id="p-pos" role="tabpanel" aria-labelledby="t-pos" hidden>
+      <article class="item" style="--i:0">
+        <div><h3>Brownie</h3><span class="tr" lang="es">Chocolate brownie</span><span class="tr" lang="en">Brownie de chocolate</span><p><span lang="es">Con nuez, chocolate encima y una cereza.</span><span lang="en">With walnuts, a chocolate drizzle and a cherry on top.</span></p></div>
+      </article>
+      <article class="item" style="--i:1">
+        <div><h3><span lang="es">Rollo de fresa</span><span lang="en">Strawberry roll</span></h3><span class="tr" lang="es">Strawberry roll cake</span><span class="tr" lang="en">Rollo de fresa</span><p><span lang="es">Pan suave enrollado con mermelada de fresa.</span><span lang="en">Soft sponge cake rolled with strawberry jam.</span></p></div>
+      </article>
+      <article class="item" style="--i:2">
+        <div><h3><span lang="es">Pastel de crema</span><span lang="en">Cream cake</span></h3><span class="tr" lang="es">Cream cake</span><span class="tr" lang="en">Pastel de crema</span><p><span lang="es">Rebanada con crema batida, chispas de colores y cereza.</span><span lang="en">A slice with whipped cream, sprinkles and a cherry.</span></p></div>
+      </article>
+      <article class="item" style="--i:3">
+        <div><h3><span lang="es">Crujiente de manzana</span><span lang="en">Apple crumble</span></h3><span class="tr" lang="es">Apple crumble</span><span class="tr" lang="en">Crujiente de manzana</span><p><span lang="es">Manzana con cubierta crujiente de avena y canela.</span><span lang="en">Baked apple with a crunchy oat and cinnamon topping.</span></p></div>
+      </article>
+    </div>
+
+    <p class="carta-note rv"><span aria-hidden="true">✦</span><span><span lang="es">Los platillos pueden cambiar. Pregunta por el menú del día al llegar o por teléfono. Las fotos marcadas como ilustrativas muestran un platillo parecido.</span><span lang="en">Dishes may change. Ask for the menu of the day when you arrive or by phone. Photos marked as samples show a similar dish.</span></span></p>
+  </div>
+</section>
+
+<section class="strip" aria-labelledby="stripT">
+  <div class="wrap strip-head">
+    <h2 class="h2 rv" id="stripT" style="font-size:clamp(34px,4vw,58px)"><span lang="es">Para abrir el apetito</span><span lang="en">A taste of the table</span></h2>
+    <div class="arrows rv">
+      <button type="button" data-dir="-1" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <button type="button" data-dir="1" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+  <div class="rail" id="rail">
+    <figure class="card"><div class="ph"><img src="assets/chilaquiles.jpg" loading="lazy" alt="" data-alt-es="Chilaquiles con huevo estrellado" data-alt-en="Chilaquiles topped with a fried egg"><span class="tag-ilus"><span lang="es">Foto ilustrativa</span><span lang="en">Sample photo</span></span></div><h3><span lang="es">Chilaquiles mixtos</span><span lang="en">Mixed chilaquiles</span></h3><p><span lang="es">Desayunos</span><span lang="en">Breakfast</span></p></figure>
+    <figure class="card"><div class="ph"><img src="assets/enchiladas.jpg" loading="lazy" alt="" data-alt-es="Enchiladas rojas y verdes" data-alt-en="Red and green enchiladas"><span class="tag-ilus"><span lang="es">Foto ilustrativa</span><span lang="en">Sample photo</span></span></div><h3>Enchiladas</h3><p><span lang="es">Comida</span><span lang="en">Lunch &amp; dinner</span></p></figure>
+    <figure class="card"><div class="ph"><img src="assets/pozole.jpg" loading="lazy" alt="" data-alt-es="Pozole rojo con tostadas" data-alt-en="Red pozole with tostadas"><span class="tag-ilus"><span lang="es">Foto ilustrativa</span><span lang="en">Sample photo</span></span></div><h3>Pozole</h3><p><span lang="es">Comida · los domingos</span><span lang="en">Lunch &amp; dinner · Sundays</span></p></figure>
+    <figure class="card"><div class="ph"><img src="assets/sopes.jpg" loading="lazy" alt="" data-alt-es="Sopes con salsa, crema y queso" data-alt-en="Sopes with salsa, cream and cheese"><span class="tag-ilus"><span lang="es">Foto ilustrativa</span><span lang="en">Sample photo</span></span></div><h3>Sopes</h3><p><span lang="es">Comida</span><span lang="en">Lunch &amp; dinner</span></p></figure>
+    <figure class="card"><div class="ph"><img src="assets/brownie.jpg" loading="lazy" alt="" data-alt-es="Brownie con chocolate y cereza" data-alt-en="Brownie with chocolate drizzle and a cherry"></div><h3>Brownie</h3><p><span lang="es">Postres</span><span lang="en">Desserts</span></p></figure>
+    <figure class="card"><div class="ph"><img src="assets/rollo.jpg" loading="lazy" alt="" data-alt-es="Rebanada de rollo de fresa" data-alt-en="Slice of strawberry roll cake"></div><h3><span lang="es">Rollo de fresa</span><span lang="en">Strawberry roll</span></h3><p><span lang="es">Postres</span><span lang="en">Desserts</span></p></figure>
+    <figure class="card"><div class="ph"><img src="assets/pastel.jpg" loading="lazy" alt="" data-alt-es="Rebanada de pastel con crema y cereza" data-alt-en="Slice of cream cake with a cherry"></div><h3><span lang="es">Pastel de crema</span><span lang="en">Cream cake</span></h3><p><span lang="es">Postres</span><span lang="en">Desserts</span></p></figure>
+    <figure class="card"><div class="ph"><img src="assets/crumble.jpg" loading="lazy" alt="" data-alt-es="Postre de manzana con cubierta crujiente" data-alt-en="Apple dessert with a crumbly topping"></div><h3><span lang="es">Crujiente de manzana</span><span lang="en">Apple crumble</span></h3><p><span lang="es">Postres</span><span lang="en">Desserts</span></p></figure>
+  </div>
+</section>
+
+<section class="historia" id="historia" aria-labelledby="histT">
+  <div class="wrap hist-grid">
+    <figure class="hist-img rv">
+      <div style="position:relative">
+        <div class="frame"><img src="assets/ventana-cantera.jpg" loading="lazy" alt="" data-alt-es="Ventana de cantera labrada en una fachada colonial" data-alt-en="Carved stone window on a colonial facade"></div>
+        <svg class="arch-line" id="archLine" viewBox="0 0 100 125" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 123V40A48 38 0 0 1 98 40V123" fill="none" stroke="currentColor" stroke-width=".6" vector-effect="non-scaling-stroke" style="stroke-width:2px"/></svg>
+      </div>
+      <figcaption><span lang="es">Foto ilustrativa de cantera labrada, como la de las ventanas del palacio.</span><span lang="en">Sample photo of carved stone, like the palace windows.</span></figcaption>
+    </figure>
+    <div>
+      <p class="eyebrow rv" style="--i:0"><span lang="es">La casa</span><span lang="en">The building</span></p>
+      <h2 class="h2 rv" style="--i:1" id="histT"><span lang="es">Comer dentro de un <span class="hl">palacio</span> de cantera</span><span lang="en">Dinner inside a stone <span class="hl">palace</span></span></h2>
+      <p class="lead rv" style="--i:2"><span lang="es">El Zocabón ocupa la planta baja del Palacio de las Rosas, una de las casonas antiguas del centro de Durango. En sus paredes cuelgan fotos de la ciudad de otros tiempos.</span><span lang="en">El Zocabón sits on the ground floor of the Palacio de las Rosas, one of the old mansions of downtown Durango. Its walls are covered with old photographs of the city.</span></p>
+      <ol class="timeline">
+        <li class="rv" style="--i:3"><span class="when"><span lang="es">Siglo XVIII</span><span lang="en">18th century</span></span><h3><span lang="es">Una casona del Durango virreinal</span><span lang="en">A colonial era mansion</span></h3><p><span lang="es">La casa se levanta en el corazón de la ciudad, a unas calles de la Catedral.</span><span lang="en">The house rises in the heart of the city, a few blocks from the Cathedral.</span></p></li>
+        <li class="rv" style="--i:4"><span class="when"><span lang="es">Porfiriato</span><span lang="en">Late 1800s</span></span><h3><span lang="es">Una fachada al estilo francés</span><span lang="en">A French style facade</span></h3><p><span lang="es">Durante el Porfiriato se remodela al gusto francés. Se dice que fue la primera casa de Durango en hacerlo.</span><span lang="en">During the Porfiriato it was remodeled in the French taste. It is said to be the first house in Durango to do so.</span></p></li>
+        <li class="rv" style="--i:5"><span class="when"><span lang="es">El nombre</span><span lang="en">The name</span></span><h3><span lang="es">Rosas talladas en piedra</span><span lang="en">Roses carved in stone</span></h3><p><span lang="es">Las ventanas del segundo piso llevan rosas labradas en cantera. De ahí viene el nombre del palacio.</span><span lang="en">The second floor windows are framed with roses carved in local cantera stone. That is where the palace got its name.</span></p></li>
+        <li class="rv" style="--i:6"><span class="when"><span lang="es">Hoy</span><span lang="en">Today</span></span><h3><span lang="es">Más de 40 años de El Zocabón</span><span lang="en">Over 40 years of El Zocabón</span></h3><p><span lang="es">Familias de Durango y viajeros de todo el mundo se sientan a la misma mesa, de la mañana a la noche.</span><span lang="en">Local families and travelers from all over the world share the same tables, from morning to night.</span></p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="viajeros" id="viajeros" aria-labelledby="viaT">
+  <svg class="tile-bg" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="96" height="96" rx="4"/><circle cx="50" cy="50" r="18"/><circle cx="50" cy="50" r="8"/><path d="M50 2c8 14 8 18 0 30-8-12-8-16 0-30ZM50 98c8-14 8-18 0-30-8 12-8 16 0 30ZM2 50c14 8 18 8 30 0-12-8-16-8-30 0ZM98 50c-14 8-18 8-30 0 12-8 16-8 30 0Z"/><path d="M2 2l20 20M98 2 78 22M2 98l20-20M98 98 78 78"/></g></svg>
+  <div class="wrap">
+    <p class="eyebrow rv" style="--i:0;color:var(--mostaza)"><span lang="es">Para quien viene de fuera</span><span lang="en">For travelers</span></p>
+    <h2 class="h2 rv" style="--i:1" id="viaT"><span lang="es">¿De visita en <span class="hl">Durango</span>?</span><span lang="en">Visiting <span class="hl">Durango</span>?</span></h2>
+    <p class="lead rv" style="--i:2;margin-top:18px"><span lang="es">Lo que más nos preguntan los viajeros, contestado antes de que llegues.</span><span lang="en">What travelers ask us most, answered before you arrive.</span></p>
+    <div class="v-grid">
+      <div class="qa rv" style="--i:3"><span class="n">01</span><h3><span lang="es">¿Hay carta en inglés?</span><span lang="en">Is there an English menu?</span></h3><p><span lang="es">Sí. Toda la carta de esta página está en español y en inglés, y abajo de la carta hay fotos de los platillos. Ábrela en tu teléfono en la mesa.</span><span lang="en">Yes. The whole menu on this page is in English and Spanish, with dish photos right below it. Open it on your phone at the table and point at what you want.</span></p></div>
+      <div class="qa rv" style="--i:4"><span class="n">02</span><h3><span lang="es">¿Qué debo probar?</span><span lang="en">What should I try?</span></h3><p><span lang="es">El caldillo durangueño es el platillo de la ciudad. Si llegas al mediodía, pide la comida corrida. Si es domingo, el pozole.</span><span lang="en">Caldillo durangueño is the city's signature dish. At noon, order the set lunch. On Sundays, go for the pozole.</span></p></div>
+      <div class="qa rv" style="--i:5"><span class="n">03</span><h3><span lang="es">¿Vas con el tiempo justo?</span><span lang="en">Short on time?</span></h3><p><span lang="es">Llámanos al <a href="tel:+526188118083">618 811 8083</a> antes de llegar y pregunta el menú del día. Así ya sabes qué pedir al sentarte.</span><span lang="en">Call us at <a href="tel:+526188118083">618 811 8083</a> before you come and ask for today's menu. You will know what to order the moment you sit down.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="visita" id="visita" aria-labelledby="visT">
+  <div class="wrap vis-grid">
+    <div class="info">
+      <div>
+        <p class="eyebrow rv" style="--i:0"><span lang="es">Visítanos</span><span lang="en">Come by</span></p>
+        <h2 class="h2 rv" style="--i:1" id="visT"><span lang="es">En pleno <span class="hl">centro</span></span><span lang="en">Right <span class="hl">downtown</span></span></h2>
+      </div>
+      <dl class="rv" style="--i:2">
+        <dt><span lang="es">Dirección</span><span lang="en">Address</span></dt>
+        <dd>Av. 5 de Febrero 513, Zona Centro<br>34000 Durango, Dgo., México</dd>
+        <dt><span lang="es">Horario</span><span lang="en">Hours</span></dt>
+        <dd><span lang="es">Lunes a domingo<br>7:30 a.m. a 10:45 p.m.</span><span lang="en">Monday to Sunday<br>7:30 a.m. to 10:45 p.m.</span></dd>
+        <dt><span lang="es">Teléfono</span><span lang="en">Phone</span></dt>
+        <dd><a href="tel:+526188118083">618 811 8083</a></dd>
+      </dl>
+      <div class="ctas rv" style="--i:3">
+        <a class="btn btn-wa" href="tel:+526188118083"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><span lang="es">Llamar</span><span lang="en">Call</span></a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant%20El%20Zocab%C3%B3n%20Durango&amp;query_place_id=ChIJ-aAsEBjIm4YRUPpjD3RpG3Y" target="_blank" rel="noopener"><span lang="es">Abrir en Google Maps</span><span lang="en">Open in Google Maps</span></a>
+      </div>
+    </div>
+    <div class="map rv" style="--i:2">
+      <iframe title="Mapa de El Zocabón" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Restaurant%20El%20Zocab%C3%B3n%2C%20Av.%205%20de%20Febrero%20513%2C%20Zona%20Centro%2C%20Durango&amp;z=17&amp;output=embed"></iframe>
+      <div class="pin"><i></i>El Zocabón</div>
+    </div>
+  </div>
+</section>
+
+<section class="cierre" aria-labelledby="cierreT">
+  <svg class="tile-bg" viewBox="0 0 100 100" aria-hidden="true" style="left:-140px;top:auto;bottom:-160px;right:auto"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="96" height="96" rx="4"/><circle cx="50" cy="50" r="18"/><circle cx="50" cy="50" r="8"/><path d="M50 2c8 14 8 18 0 30-8-12-8-16 0-30ZM50 98c8-14 8-18 0-30-8 12-8 16 0 30ZM2 50c14 8 18 8 30 0-12-8-16-8-30 0ZM98 50c-14 8-18 8-30 0 12-8 16-8 30 0Z"/><path d="M2 2l20 20M98 2 78 22M2 98l20-20M98 98 78 78"/></g></svg>
+  <div class="rv">
+    <p class="eyebrow"><span lang="es">Te esperamos</span><span lang="en">See you soon</span></p>
+    <h2 class="big" id="cierreT"><span lang="es">Hay mesa para ti</span><span lang="en">There is a table for you</span></h2>
+    <div class="ctas">
+      <a class="btn btn-wa" href="tel:+526188118083"><span lang="es">Llamar</span><span lang="en">Call</span> 618 811 8083</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a href="#top" class="brand" aria-label="El Zocabón, volver arriba"></a>
+      <div>
+        <p><span lang="es">Restaurante El Zocabón · Palacio de las Rosas</span><span lang="en">El Zocabón Restaurant · Palacio de las Rosas</span><br>Av. 5 de Febrero 513, Zona Centro, Durango</p>
+        <p style="margin-top:6px"><span lang="es">Diario de 7:30 a.m. a 10:45 p.m.</span><span lang="en">Daily 7:30 a.m. to 10:45 p.m.</span> · <a href="tel:+526188118083">618 811 8083</a></p>
+      </div>
+      <div class="social">
+        <a href="https://www.instagram.com/el_zocabon/" target="_blank" rel="noopener" aria-label="Instagram @el_zocabon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="https://www.facebook.com/ElZocabonRestaurante" target="_blank" rel="noopener" aria-label="Facebook El Zocabón"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v7h4v-7h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8Z"/></svg></a>
+        <a href="tel:+526188118083" aria-label="Llamar / Call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></a>
+      </div>
+    </div>
+    <p class="credits"><span lang="es">Las fotos marcadas como ilustrativas son de Pexels y muestran platillos parecidos. Fotos de postres y video: El Zocabón.</span><span lang="en">Photos marked as samples come from Pexels and show similar dishes. Dessert photos and video: El Zocabón.</span></p>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="tel:+526188118083" aria-label="Llamar a El Zocabón"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></a>
+
+<script>
+(() => {
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+const smoothstep = (p, e0, e1) => { const t = clamp((p - e0) / (e1 - e0), 0, 1); return t * t * (3 - 2 * t); };
+const RM = matchMedia('(prefers-reduced-motion: reduce)');
+
+/* ---------- idioma ---------- */
+const TITLE = { es: 'El Zocabón | Restaurante en el Centro de Durango · Menu in English', en: 'El Zocabón | Restaurant in downtown Durango · Menú en español' };
+function setLang(l, animate) {
+  const apply = () => {
+    const r = document.documentElement;
+    r.dataset.lang = l; r.lang = l;
+    try { localStorage.setItem('zocabon-lang', l); } catch (e) {}
+    $$('[data-alt-es]').forEach(i => { i.alt = l === 'es' ? i.dataset.altEs : i.dataset.altEn; });
+    $$('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.set === l)));
+    document.title = TITLE[l];
+    moveInk();
+    bands.forEach(b => { b.op = -1; b.k = -1; });
+    if (typeof updateCaptions === 'function') updateCaptions(shown);
+  };
+  if (!animate || RM.matches) return apply();
+  document.body.classList.add('swapping');
+  setTimeout(() => { apply(); document.body.classList.remove('swapping'); }, 170);
+}
+$$('.lang button, .lang-hero').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set, true)));
+
+/* ---------- dividir títulos de la portada en palabras ---------- */
+function rng(seed) { let s = seed >>> 0; return () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296; }
+$$('.split').forEach((el, n) => {
+  const r = rng(7 + n * 31);
+  const words = [];
+  const walk = (node, parent) => {
+    [...node.childNodes].forEach(ch => {
+      if (ch.nodeType === 3) {
+        ch.textContent.split(/(\s+)/).forEach(part => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { parent.appendChild(document.createTextNode(' ')); return; }
+          const w = document.createElement('span'); w.className = 'w'; w.textContent = part;
+          parent.appendChild(w); words.push(w);
+        });
+      } else {
+        const clone = ch.cloneNode(false); parent.appendChild(clone); walk(ch, clone);
+      }
+    });
+  };
+  const frag = document.createElement('span');
+  walk(el, frag);
+  const full = el.textContent.replace(/\s+/g, ' ').trim();
+  el.textContent = '';
+  const sr = document.createElement('span'); sr.className = 'sr'; sr.textContent = full;
+  frag.setAttribute('aria-hidden', 'true');
+  el.append(sr, frag);
+  words.forEach((w, i) => w.style.setProperty('--th', (i / Math.max(1, words.length) * 0.5 + r() * 0.05).toFixed(3)));
+});
+
+/* ---------- portada ---------- */
+const hero = $('.hero'), stage = $('#stage'), arch = $('#arch'), video = $('#hero'), ring = $('#ring'), hoursCard = $('#hoursCard');
+const bands = $$('.band').map(el => ({ el, a: +el.dataset.a, b: +el.dataset.b, ramp: +el.dataset.ramp || 0, op: -1, k: -1 }));
+let target = 0, shown = 0, rafId = null, lastTick = 0, heroOnScreen = true, loadK = 0, lastS = -1, lastT = -1, lastHc = -1;
+
+function heroProgress() {
+  const r = hero.getBoundingClientRect();
+  const span = r.height - innerHeight;
+  return span > 0 ? clamp(-r.top / span, 0, 1) : 0;
+}
+function updateCaptions(p) {
+  if (!scrubOn) return;
+  const n = bands.length;
+  bands.forEach((b, i) => {
+    const f = Math.min(0.02, (b.b - b.a) / 3);
+    const op = (i === 0 ? 1 : smoothstep(p, b.a, b.a + f)) * (i === n - 1 ? 1 : 1 - smoothstep(p, b.b - f, b.b));
+    let k = clamp((p - b.a) / (b.ramp || Math.min(0.025, (b.b - b.a) * 0.35)), 0, 1);
+    if (i === 0) k = Math.max(k, loadK);
+    if (Math.abs(op - b.op) > 0.004 || (op === 0) !== (b.op === 0)) {
+      b.op = op; b.el.style.opacity = op.toFixed(3);
+      b.el.style.visibility = op < 0.01 ? 'hidden' : 'visible';
+      b.el.style.pointerEvents = op < 0.5 ? 'none' : '';
+    }
+    if (Math.abs(k - b.k) > 0.008) { b.k = k; b.el.style.setProperty('--k', k.toFixed(3)); }
+  });
+}
+
+let seekBusy = false, pendingTime = null;
+function requestSeek(tm) {
+  if (!video.duration) return;
+  if (seekBusy) { pendingTime = tm; return; }
+  seekBusy = true; video.currentTime = tm;
+}
+video.addEventListener('seeked', () => { seekBusy = false; if (pendingTime !== null) { const tm = pendingTime; pendingTime = null; requestSeek(tm); } });
+video.addEventListener('error', () => { seekBusy = false; pendingTime = null; failVideo(); });
+
+function tick(now) {
+  const dt = Math.min(100, now - (lastTick || now)); lastTick = now;
+  shown += (target - shown) * (1 - Math.pow(1 - 0.16, dt / 16.667));
+  if (Math.abs(target - shown) < 0.0005) { shown = target; rafId = null; lastTick = 0; }
+  else rafId = requestAnimationFrame(tick);
+  if (video.duration) requestSeek(shown * (video.duration - 0.05));
+  updateCaptions(shown);
+}
+function onScroll() {
+  target = heroProgress();
+  if (rafId === null && heroOnScreen) rafId = requestAnimationFrame(tick);
+}
+
+let heroInit = false;
+function initHeroOnce() {
+  if (heroInit) return; heroInit = true;
+  $('#archMedia').style.backgroundImage = "url('assets/hero-poster.jpg')";
+  let started = false;
+  const start = () => { if (started) return; started = true; loadHeroBlob().catch(failVideo); };
+  const pi = new Image(); pi.onload = start; pi.onerror = start; pi.src = 'assets/hero-poster.jpg';
+  setTimeout(start, 4000);
+}
+async function loadHeroBlob() {
+  const ctrl = new AbortController();
+  let watchdog = setTimeout(() => ctrl.abort(), 20000);
+  const res = await fetch('assets/hero-scrub.mp4', { priority: 'low', signal: ctrl.signal });
+  if (!res.ok) throw new Error('video ' + res.status);
+  const total = Number(res.headers.get('Content-Length')) || 1738285;
+  const reader = res.body.getReader();
+  const chunks = []; let got = 0, lastRing = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    clearTimeout(watchdog); watchdog = setTimeout(() => ctrl.abort(), 20000);
+    chunks.push(value); got += value.length;
+    const frac = Math.min(1, got / total), now = performance.now();
+    if (now - lastRing > 100 || frac === 1) { lastRing = now; ring.style.setProperty('--ld', Math.round(126 * (1 - frac))); }
+  }
+  clearTimeout(watchdog);
+  ring.style.setProperty('--ld', 0);
+  video.src = URL.createObjectURL(new Blob(chunks, { type: 'video/mp4' }));
+  video.load();
+  video.addEventListener('canplay', () => {
+    requestSeek(heroProgress() * (video.duration - 0.05));
+    stage.classList.add('video-ready');
+  }, { once: true });
+}
+function failVideo() {
+  stage.classList.add('video-failed');
+  ring.style.display = 'none';
+  $('#chev').style.display = '';
+}
+
+new IntersectionObserver(es => { heroOnScreen = es[0].isIntersecting; if (heroOnScreen) onScroll(); }).observe(hero);
+
+const GATES = [
+  '(max-width: 720px)',
+  '(orientation: portrait) and (max-width: 1024px)',
+  '(orientation: portrait) and (pointer: coarse)',
+  '(orientation: landscape) and (pointer: coarse) and (max-height: 560px)',
+  '(prefers-reduced-motion: reduce)'
+];
+let scrubOn = false;
+function clearHeroInline() {
+  bands.forEach(b => { b.el.style.opacity = ''; b.el.style.visibility = ''; b.el.style.pointerEvents = ''; b.el.style.removeProperty('--k'); });
+}
+function enableScrub() {
+  if (scrubOn) return; scrubOn = true;
+  initHeroOnce();
+  addEventListener('scroll', onScroll, { passive: true });
+  bands.forEach(b => { b.op = -1; b.k = -1; }); lastS = lastT = lastHc = -1;
+  target = shown = heroProgress();
+  updateCaptions(shown);
+  onScroll();
+}
+function disableScrub() {
+  if (!scrubOn) return; scrubOn = false;
+  removeEventListener('scroll', onScroll);
+  if (rafId !== null) { cancelAnimationFrame(rafId); rafId = null; }
+  clearHeroInline();
+}
+function applyHeroMode() { if (GATES.some(q => matchMedia(q).matches)) disableScrub(); else enableScrub(); }
+const MQLS = GATES.map(q => matchMedia(q));
+MQLS.forEach(m => m.addEventListener('change', applyHeroMode));
+
+/* armado inicial de la primera banda */
+function loadIn() {
+  const t0 = performance.now();
+  const step = now => {
+    loadK = Math.min(1, (now - t0) / 1300);
+    bands[0].k = -1; updateCaptions(shown);
+    if (loadK < 1) requestAnimationFrame(step);
+  };
+  if (RM.matches) { loadK = 1; return; }
+  requestAnimationFrame(step);
+}
+
+/* ---------- navegación y botón flotante ---------- */
+const nav = $('.nav'), fab = $('#fab');
+let navSolid = null, fabOn = null;
+function onPageScroll() {
+  const y = scrollY;
+  const solid = y > 40;
+  if (solid !== navSolid) { navSolid = solid; nav.classList.toggle('solid', solid); }
+  const on = y > innerHeight * 0.8;
+  if (on !== fabOn) { fabOn = on; fab.classList.toggle('on', on); }
+}
+addEventListener('scroll', onPageScroll, { passive: true });
+
+/* ---------- entradas ---------- */
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const el = e.target; el.classList.add('in'); io.unobserve(el);
+  const kids = el.querySelectorAll('.rv');
+  const maxI = Math.max(0, ...[...kids].map(k => +getComputedStyle(k).getPropertyValue('--i') || 0));
+  setTimeout(() => el.classList.add('settled'), 900 + maxI * 90);
+  el.querySelectorAll('[data-count]').forEach(countUp);
+}), { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+$$('main > section:not(.hero), footer').forEach(s => io.observe(s));
+$$('.rv').forEach(el => { if (!el.closest('main > section:not(.hero), footer')) el.classList.add('in'); });
+
+function fmt(v, el) {
+  const dec = +el.dataset.dec || 0;
+  let s = v.toFixed(dec);
+  if (el.dataset.sep) s = Math.round(v).toLocaleString('en-US');
+  return (el.dataset.prefix || '') + s;
+}
+function countUp(el) {
+  const end = parseFloat(el.dataset.count);
+  if (RM.matches) { el.textContent = fmt(end, el); return; }
+  const t0 = performance.now(), dur = 1500;
+  const step = now => {
+    const t = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - t, 3);
+    el.textContent = fmt(end * e, el);
+    if (t < 1 && !RM.matches) requestAnimationFrame(step); else el.textContent = fmt(end, el);
+  };
+  requestAnimationFrame(step);
+}
+
+/* ---------- pestañas de la carta ---------- */
+const tabs = $$('.tab'), ink = $('.tab-ink');
+function moveInk() {
+  const sel = tabs.find(t => t.getAttribute('aria-selected') === 'true');
+  if (!sel || !ink) return;
+  ink.style.width = sel.offsetWidth + 'px';
+  ink.style.transform = 'translateX(' + sel.offsetLeft + 'px)';
+}
+function selectTab(tab, focus) {
+  tabs.forEach(t => {
+    const on = t === tab;
+    t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1;
+    const p = document.getElementById(t.getAttribute('aria-controls'));
+    p.hidden = !on; p.classList.toggle('show', on);
+  });
+  if (focus) tab.focus();
+  moveInk();
+}
+tabs.forEach((t, i) => {
+  t.addEventListener('click', () => selectTab(t));
+  t.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+      e.preventDefault();
+      selectTab(tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length], true);
+    }
+  });
+});
+addEventListener('resize', moveInk);
+if (document.fonts) document.fonts.ready.then(moveInk);
+
+/* ---------- tira de platillos ---------- */
+const rail = $('#rail');
+$$('.arrows button').forEach(b => b.addEventListener('click', () => {
+  const card = rail.querySelector('.card');
+  rail.scrollBy({ left: (+b.dataset.dir) * (card.offsetWidth + 18) * 2, behavior: RM.matches ? 'auto' : 'smooth' });
+}));
+
+/* ---------- línea del arco en la historia ---------- */
+const archLine = $('#archLine'), histImg = $('.hist-img');
+let lastDraw = -1, drawRaf = null;
+function drawArch() {
+  drawRaf = null;
+  if (RM.matches) { if (lastDraw !== 1) { lastDraw = 1; archLine.style.setProperty('--draw', 1); } return; }
+  const r = histImg.getBoundingClientRect();
+  const d = clamp((innerHeight - r.top) / (innerHeight * 0.9), 0, 1);
+  if (Math.abs(d - lastDraw) > 0.01) { lastDraw = d; archLine.style.setProperty('--draw', d.toFixed(3)); }
+}
+const histIO = new IntersectionObserver(es => { histOn = es[0].isIntersecting; if (histOn) drawArch(); });
+let histOn = false; histIO.observe(histImg);
+addEventListener('scroll', () => { if (histOn && drawRaf === null) drawRaf = requestAnimationFrame(drawArch); }, { passive: true });
+
+/* ---------- pausar ciclos fuera de pantalla y en pestañas ocultas ---------- */
+const offIO = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('off', !e.isIntersecting)));
+$$('.viajeros, .visita').forEach(s => offIO.observe(s));
+document.addEventListener('visibilitychange', () => document.body.classList.toggle('paused', document.hidden));
+
+/* ---------- movimiento reducido en vivo ---------- */
+RM.addEventListener('change', e => {
+  if (e.matches) {
+    loadK = 1;
+    $$('[data-count]').forEach(el => { el.textContent = fmt(parseFloat(el.dataset.count), el); });
+    $$('main > section, footer').forEach(s => s.classList.add('in', 'settled'));
+    drawArch();
+  } else {
+    lastDraw = -1; drawArch();
+  }
+  applyHeroMode();
+});
+
+/* ---------- inicio ---------- */
+let initial = 'es';
+try { initial = localStorage.getItem('zocabon-lang') || ((navigator.language || 'es').toLowerCase().startsWith('es') ? 'es' : 'en'); } catch (e) {}
+setLang(initial, false);
+applyHeroMode();
+loadIn();
+onPageScroll();
+})();
+</script>
+</body>
+</html>
